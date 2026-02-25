@@ -35,7 +35,7 @@ schema_write_file = types.FunctionDeclaration(
                 type=types.Type.STRING,
                 description="Content to update the file"
             ),
-        }
+        },
         required=["file_path","content"]
     ),
 )

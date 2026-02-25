@@ -30,7 +30,7 @@ schema_get_file_content = types.FunctionDeclaration(
                 type=types.Type.STRING,
                 description="File path to print file content, relative to the working directory"
             )
-        }
+        },
         required=["file_path"]
     ),
 )

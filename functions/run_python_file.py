@@ -54,7 +54,7 @@ schema_run_python_file = types.FunctionDeclaration(
                     type=types.Type.STRING
                 )
             ),
-        }
+        },
         required=["file_path"]
     ),
 )
